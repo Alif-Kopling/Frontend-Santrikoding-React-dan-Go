@@ -8,7 +8,7 @@ interface RegisterRequest {
     password: string;
 }
 
-export const userRegister = () => {
+export const useRegister = () => {
     return useMutation({
         mutationFn: async (data: RegisterRequest) => {
             const response = await Api.post('/api/register', data);
